@@ -19,6 +19,21 @@
 | 缺少 `fastapi` | 在仓库根目录 `pip install -e "./host[claw]"` |
 | COM 口冲突 | 同一 COM 只能被一个程序占用 |
 
+## Utah 看门狗健康检查
+
+1. 双击 `Start Utah Watchdog.bat`。
+2. 确认控制台显示 `[UTAH-WATCHDOG] Monitoring 'projects' for .flux file changes...`。
+3. 将 `.flux` 或 `.json` 文件放入 `projects/`。
+4. 确认硬件响应：`Hardware confirmed: Intent Resolved.`
+
+### 看门狗故障
+
+| 问题 | 处理 |
+|------|------|
+| `CRITICAL FLUX: No devices found` | 检查 USB 连接；确保没有其他串口监视器打开。 |
+| `Syntax Fracture` | 检查 `.flux` 文件的 JSON 格式是否正确。 |
+| `Topology Error` | 检查 `compiler.py` 日志；确保积木与连线有效。 |
+
 ## 全知发现甲板
 
 1. `pip install -e "host[daemon]"`

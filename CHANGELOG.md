@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.5 - 2026-07-07
+
+- **Utah Watchdog**: `utah_watchdog.py` + `Start Utah Watchdog.bat` — auto-deploy on `projects/` save
+- **Utah Forge**: `utah_forge.py` + `Start Utah Forge.bat` — desktop inject GUI (public)
+- **Sovereign operator pack**: tracked `.sovereign/README.md`, `docs/`, `examples/`; guides polished
+- **Docs**: `utah-watchdog.md`, `sovereign-operator-pack.md` (EN + 中文); runbooks and tutorials updated
+- **Version** bump to 0.8.5
+
 ## 0.8.4 - 2026-05-29
 
 - **Reality substrate (Class-1)**: AkashicFileSystem, ChronoKinetic, MnemonicProxy, BiosymmetricBus, SpatialUI, CausalDebugger, EigenStateCompiler, GenesisProtocol

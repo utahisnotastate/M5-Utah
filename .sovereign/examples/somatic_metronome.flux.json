@@ -1,0 +1,38 @@
+{
+  "name": "Somatic Metronome",
+  "version": 1,
+  "description": "1Hz visual breath pacing with haptic pulse — parasympathetic entrainment demo",
+  "bricks": [
+    {
+      "id": "t1",
+      "type": "when_start",
+      "x": 40,
+      "y": 80,
+      "params": {}
+    },
+    {
+      "id": "b1",
+      "type": "show_message",
+      "x": 80,
+      "y": 120,
+      "params": {
+        "text": "Breathe",
+        "color": "cyan"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "play_sound",
+      "x": 280,
+      "y": 120,
+      "params": {
+        "pitch": "low",
+        "length": "short"
+      }
+    }
+  ],
+  "links": [
+    {"from": "t1", "to": "b1"},
+    {"from": "b1", "to": "b2"}
+  ]
+}

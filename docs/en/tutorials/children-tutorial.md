@@ -43,6 +43,14 @@ You should see **Hello!** on the screen.
 Click **💾 Save Project** and choose where to save.  
 Next time, use **📂 Open Project** to load it.
 
+## Step 6 — The Magic Mailbox (Fast Mode)
+
+Ask a grown-up to start the **Utah Watchdog**. Now you have a **Magic Mailbox**!
+
+1. Save your project into the **projects** folder.
+2. The moment you save, the project teleports to your device!
+3. Change a color, save again — it changes instantly.
+
 ## Brick cheat sheet
 
 | Brick | What it does |

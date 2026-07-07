@@ -9,7 +9,15 @@ Utah Flux Studio is a visual IDE for children, makers, and enterprise teams. Dra
 
 ## Start the app (no CLI)
 
-### Windows (easiest)
+### Sovereign Watchdog (New!)
+
+For the fastest development cycle, use the **Utah Watchdog**. It automatically detects your M5Stack and deploys your projects as soon as you save them.
+
+1. Double-click `Start Utah Watchdog.bat`
+2. Drop any `.flux.json` or `.py` file into the `projects/` folder.
+3. Your M5Stack updates instantly.
+
+### Windows (Standard)
 
 Double-click:
 
@@ -38,7 +46,7 @@ Under the hood:
 
 - **Utah-Flux** library (`host/utah_flux/`) — Lego bricks, project files, compiler
 - **m5resolver** engine (`host/m5resolver/`) — validation, typestate, secure wire, agentic recovery
-- **Firmware** (`firmware/`) — dual-core M5Kernel runtime on ESP32 (flash once)
+- **Firmware** (`firmware/`) — dual-core M5Kernel + Omega / Sovereign / Reality substrate stacks
 
 ## Why m5-utah vs the alternatives
 
@@ -71,7 +79,7 @@ The M5Stack ecosystem offers many entry points. **m5-utah** is the only stack th
 
 **Summary:** Arduino and ESP-IDF give you raw control but no unified intent pipeline, no typestate guards, and no kid-friendly IDE. UIFlow and EZData optimize for beginners or cloud dashboards but hide the wire protocol and lack formal verification, anti-replay fences, and dual-core orchestration. **m5-utah** targets both audiences: Lego-simple UX up front, bulletproof engineering underneath.
 
-## Production architecture (v0.8.4)
+## Production architecture (v0.8.5)
 
 ```
 [Human intent / Utah Flux / vibe IDE]
@@ -114,8 +122,10 @@ Browser: http://127.0.0.1:8024
 | Lego IDE (kids) | `Start Utah Flux Studio.bat` | 8765 |
 | Omniscient discovery | `launch/Start Omniscient Studio.bat` | 8000 |
 | UtahClaw canvas | `Start UtahClaw Studio.bat` | 8024 |
+| Utah Watchdog | `Start Utah Watchdog.bat` | auto-deploy |
+| Utah Forge GUI | `Start Utah Forge.bat` | inject |
 
-Docs: [docs/en/utah-claw-studio.md](docs/en/utah-claw-studio.md) · [中文](docs/zh/utah-claw-studio.md)
+Docs: [docs/en/utah-claw-studio.md](docs/en/utah-claw-studio.md) · [Utah Watchdog](docs/en/utah-watchdog.md) · [中文](docs/zh/utah-claw-studio.md)
 
 ## Omega defense stack (firmware)
 
@@ -166,7 +176,8 @@ After that, children use only Utah Flux Studio.
 | `registry/` | Hardware unit catalog |
 | `android/` | Mesh participant + USB fast-path bridge |
 | `projects/` | Example `.flux.json` projects |
-| `launch/` | Double-click launchers (Flux, UtahClaw, Omniscient) |
+| `launch/` | Double-click launchers (Flux, UtahClaw, Omniscient, Watchdog, Forge) |
+| `.sovereign/` | Sovereign operator pack (guides + examples) — see [sovereign-operator-pack.md](docs/en/sovereign-operator-pack.md) |
 | `Install UtahClaw.bat` | One-time UtahClaw + Ollama deps |
 | `adr/` | Architecture decision records |
 | `docs/` | Guides (English / 中文) |

@@ -15,6 +15,9 @@
 | 主权边缘层 | ✅ v0.8.3 |
 | 现实基底（Class-1） | ✅ v0.8.4 |
 | 场图编译器（Sanctum） | ✅ `field_compiler.py` |
+| Utah 看门狗自动部署 | ✅ `utah_watchdog.py` |
+| Utah Forge GUI | ✅ `utah_forge.py` |
+| 主权操作包 | ✅ `.sovereign/docs` + `examples` |
 | `Install UtahClaw.bat` / 根目录启动器 | ✅ Windows |
 
 ## 板卡

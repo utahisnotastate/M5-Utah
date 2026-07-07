@@ -26,6 +26,15 @@ Thumbs.db
 host/*.egg-info/
 .junie/
 
-# Sovereign Ghost Forge — LOCAL ONLY, never push to cloud/GitHub
+# Sovereign Ghost Forge — LOCAL ONLY, never push
 ghost_forge.py
-.sovereign/
+.sovereign/Start Ghost Forge.bat
+
+# Sovereign operator pack — safe to commit (README, guides, examples)
+!.sovereign/
+.sovereign/*
+!.sovereign/README.md
+!.sovereign/docs/
+!.sovereign/docs/**
+!.sovereign/examples/
+!.sovereign/examples/**

@@ -15,6 +15,9 @@
 | Sovereign edge tier | ✅ v0.8.3 |
 | Reality substrate (Class-1) | ✅ v0.8.4 |
 | Field graph compiler (Sanctum) | ✅ `field_compiler.py` |
+| Utah Watchdog auto-deploy | ✅ `utah_watchdog.py` |
+| Utah Forge GUI | ✅ `utah_forge.py` |
+| Sovereign operator pack | ✅ `.sovereign/docs` + `examples` |
 | `Install UtahClaw.bat` / root launcher | ✅ Windows |
 
 ## Boards

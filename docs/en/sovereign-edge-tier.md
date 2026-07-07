@@ -12,6 +12,8 @@ Integrated via `sovereignEdgeInit()` and `sovereignEdgeTick()` (called from `ome
 | **MatrixCompute** | `MatrixCompute.*` | IRAM 2-bit weight lattice telematic vector scoring |
 | **SwarmSoul** | `SwarmSoul.*` | `ExecutionFrame` ESP-NOW conslation (10ms, shared mesh radio) |
 
+Host auto-deploy: [Utah Watchdog](utah-watchdog.md) (`utah_watchdog.py`).
+
 ## Boot integration
 
 ```
@@ -36,7 +38,11 @@ ESP-NOW receive demux in `MeshStateMirror`:
 - `sizeof(MeshStateVector)` → Byzantine mirror failover
 - `sizeof(ExecutionFrame)` → SwarmSoul peer adoption
 
-## Telemetry (`sovereign_*` metrics)
+## Utah Watchdog (auto-deploy)
+
+Save any `.flux.json` in `projects/` while **`Start Utah Watchdog.bat`** is running — the daemon compiles (if needed) and streams the intent over USB. See [utah-watchdog.md](utah-watchdog.md).
+
+## Platform notes
 
 | Field | Meaning |
 |-------|---------|
@@ -47,7 +53,7 @@ ESP-NOW receive demux in `MeshStateMirror`:
 
 Capabilities: `declarative_phonon_routing`, `memristive_matrix_compute`, `swarm_soul_conslation`.
 
-## Platform notes
+## Telemetry (`sovereign_*` metrics)
 
 - **AcousticMask** uses legacy `driver/i2s.h` when available. On CoreS3 with M5 codec routing, I2S on GPIO 12/13/14 may be unavailable — the mask degrades gracefully with a serial log (no crash).
 - **SwarmSoul** does not double-initialize ESP-NOW; it shares the mesh bus initialized by `MeshStateMirror`.

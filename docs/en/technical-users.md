@@ -7,6 +7,7 @@
 | Utah Flux Studio | `host/utah_flux/studio.py` | Lego brick GUI (port 8765) |
 | **UtahClaw canvas** | `host/utah_flux/static/utah_studio.html` | Intent-resolution UI (port 8024) |
 | **Omniscient deck** | `host/utah_flux/omniscient_daemon.py` | Auto-discovery (port 8000) |
+| **Utah Watchdog** | `utah_watchdog.py` | Sovereign Auto-Deployer |
 | UtahClaw daemon | `host/utah_flux/utahclaw_daemon.py` | Ollama + serial bridge |
 | Field graph compiler | `host/utah_flux/field_compiler.py` | Sanctum `nodes`/`bindings` → display intents |
 | m5resolver | `host/m5resolver/` | Intents, typestate, secure wire, agent |
@@ -21,6 +22,7 @@
 - **Children / makers:** `Start Utah Flux Studio.bat`
 - **Vibe-coding engineers:** `Install UtahClaw.bat` → `Start UtahClaw Studio.bat` + Ollama
 - **Discovery demos:** `launch/Start Omniscient Studio.bat`
+- **Rapid Manifestation:** `Start Utah Watchdog.bat` + `projects/*.flux`
 - **Developers:** `pip install -e host`, `pytest`, `examples/`
 - **Sanctum field graphs:** `projects/sanctum.flux.json` + `field_compiler.py` (see [field-graph-compiler.md](field-graph-compiler.md))
 

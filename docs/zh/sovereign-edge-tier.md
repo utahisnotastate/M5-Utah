@@ -10,7 +10,9 @@
 |------|------|------|
 | **AcousticMask** | `AcousticMask.*` | Core 0 I2S DMA 布朗噪声流（`mask_phonon` 任务） |
 | **MatrixCompute** | `MatrixCompute.*` | IRAM 2-bit 权重格点遥测向量评分 |
-| **SwarmSoul** | `SwarmSoul.*` | `ExecutionFrame` ESP-NOW 同步（10ms，共享网状射频） |
+| **SwarmSoul** | `SwarmSoul.*` | `ExecutionFrame` ESP-NOW conslation (10ms, shared mesh radio) |
+
+主机自动部署：[Utah 看门狗](utah-watchdog.md)（`utah_watchdog.py`）。
 
 ## 启动集成
 
@@ -31,6 +33,10 @@ m5IntegratedKernelBoot()
 | `sovereign_phonon_active` | 声学掩蔽任务是否运行（1/0） |
 
 能力字符串：`declarative_phonon_routing`、`memristive_matrix_compute`、`swarm_soul_conslation`。
+
+## Utah 看门狗（自动部署）
+
+在 **`Start Utah Watchdog.bat`** 运行时，将任意 `.flux.json` 保存到 `projects/` — 守护进程会编译（如需要）并通过 USB 下发意图。详见 [utah-watchdog.md](utah-watchdog.md)。
 
 ## 平台说明
 

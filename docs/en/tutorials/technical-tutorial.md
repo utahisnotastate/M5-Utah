@@ -125,6 +125,16 @@ mesh.update_local_registry({"units": []})
 
 Peers discover each other via UDP broadcast and share registry fingerprints.
 
+## 10. Rapid Manifestation (Sovereign Watchdog)
+
+The **Utah Watchdog** allows for a zero-click, zero-compilation development cycle.
+
+1. Launch the watchdog: `Start Utah Watchdog.bat`.
+2. Save any `.flux` or `.json` project into the `projects/` directory.
+3. The watchdog detects the change, resolves the intent via `utah_flux.compiler`, and beams it to the hardware.
+
+This eliminates the 3-minute wait for C++ compilation and flashing.
+
 ## 11. Time-travel debugging (v0.3.3)
 
 Firmware journals intent fingerprints + heap on every registry/intent change.  
@@ -152,3 +162,4 @@ if not result.ok:
 - ADR 0001 — Intent-first
 - ADR 0003 — Registry-driven units
 - ADR 0004 — Hardware Context Protocol
+- [Omega-Tier Substrate](../reality-substrate.md)

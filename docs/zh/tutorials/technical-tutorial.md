@@ -65,6 +65,17 @@ ctl.close()
 pytest
 ```
 
-## 8. 架构文档
+## 8. 快速表现 (Utah 看门狗)
 
-ADR 0001、0003、0004
+**Utah Watchdog** 支持零点击、零编译的开发循环。
+
+1. 启动看门狗：`Start Utah Watchdog.bat`。
+2. 将任何 `.flux` 或 `.json` 项目保存到 `projects/` 目录。
+3. 看门狗会自动检测变化，通过 `utah_flux.compiler` 解析意图，并将其发射到硬件。
+
+这消除了 3 分钟的 C++ 编译和刷写等待时间。
+
+## 9. 架构文档
+
+- ADR 0001、0003、0004
+- [Omega-Tier 基底](../reality-substrate.md)

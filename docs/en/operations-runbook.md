@@ -19,6 +19,21 @@
 | `fastapi` / `uvicorn` missing | `pip install -e "./host[claw]"` from repo root |
 | Port conflict on COM | Only one app (UtahClaw, Ghost Forge, PlatformIO monitor) per port |
 
+## Utah Watchdog health checks
+
+1. Double-click `Start Utah Watchdog.bat`.
+2. Confirm the console shows `[UTAH-WATCHDOG] Monitoring 'projects' for .flux file changes...`.
+3. Drop a `.flux` or `.json` file into `projects/`.
+4. Confirm hardware acknowledgment: `Hardware confirmed: Intent Resolved.`
+
+### Watchdog incidents
+
+| Issue | Action |
+|-------|--------|
+| `CRITICAL FLUX: No devices found` | Check USB connection; ensure no other serial monitors are open. |
+| `Syntax Fracture` | Check JSON validity of the `.flux` file. |
+| `Topology Error` | Check `compiler.py` logs; ensure bricks and links are valid. |
+
 ## Omniscient discovery deck
 
 1. `pip install -e "host[daemon]"`
@@ -44,7 +59,7 @@
 
 1. Export Live Log text from browser
 2. Save customer `.flux.json`
-3. Note firmware version (git commit) and `host` package version (`0.8.2`)
+3. Note firmware version (git commit) and `host` package version (`0.8.5`)
 4. Reproduce with same starter template
 5. File issue with logs + project file
 
