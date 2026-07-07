@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "utah-flux"
-version = "0.8.5"
+version = "0.8.6"
 description = "Utah Flux Studio — visual Lego IDE for M5Stack (no CLI required)"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -13,6 +13,14 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+studio = [
+  "fastapi>=0.100",
+  "uvicorn[standard]>=0.23",
+  "websockets>=11",
+  "ollama>=0.3",
+  "watchdog>=3.0",
+  "platformio>=6.1",
+]
 daemon = [
   "fastapi>=0.100",
   "uvicorn[standard]>=0.23",
@@ -27,6 +35,7 @@ claw = [
 
 [project.scripts]
 utah-flux-studio = "utah_flux.studio:main"
+utah-studio = "utah_flux.unified_studio:main"
 utah-flux-omniscient = "utah_flux.omniscient_daemon:main"
 utah-claw-studio = "utah_flux.utahclaw_daemon:main"
 m5-vibe-server = "m5resolver.vibe_server:main"
@@ -39,4 +48,4 @@ where = ["."]
 include = ["m5resolver*", "utah_flux*"]
 
 [tool.setuptools.package-data]
-utah_flux = ["static/*"]
+utah_flux = ["static/*", "static/unified/*"]

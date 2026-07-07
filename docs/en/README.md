@@ -30,7 +30,7 @@
 | System architecture | — | [architecture.md](architecture.md) |
 | Omega defense (firmware) | flash once | [omega-defense-stack.md](omega-defense-stack.md) |
 | Sovereign edge tier | flash once | [sovereign-edge-tier.md](sovereign-edge-tier.md) |
-| Utah Watchdog | `Start Utah Watchdog.bat` | [utah-watchdog.md](utah-watchdog.md) |
+| Utah Studio (unified GUI) | `Start Utah Studio.bat` | [utah-studio.md](utah-studio.md) |
 | Utah Forge GUI | `Start Utah Forge.bat` | — |
 | Sovereign operator pack | `.sovereign/` | [sovereign-operator-pack.md](sovereign-operator-pack.md) |
 | Reality substrate (Class-1) | flash once | [reality-substrate.md](reality-substrate.md) |

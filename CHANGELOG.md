@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.0.0 - 2026-07-07
+### Sovereign Consolidation & SOTA UI Upgrade
+- **Kernel Evolution**: Upgraded `utah_flux_core.py` to v3.0 "Omega-Manifold", implementing a fully reactive, node-based rendering engine with `ObservableField` support.
+- **Visual Manifold**: Overhauled Utah Flux Studio with a SOTA Cyberpunk aesthetic, glassmorphism, and neon telemetry.
+- **Unified CLI**: Consolidated all development tools (Watchdog, Studio, Forge) into the `utah_watchdog.py` Sovereign CLI.
+- **Enhanced Rendering**: Optimized 60FPS flicker-free geometry with intelligent localized clearing and sine-wave interpolation.
+- **Reactive Nodes**: Added support for generic `TelemetryOverlay`, `ObservableLens`, and `StatusCard` nodes in the MicroPython core.
+
+## 0.9.0 - 2026-07-07
+
+- **Glass-Forge Upgrade**: Sovereign SOTA GUI architecture for CoreS3
+- **utah_flux_core.py**: New MicroPython "Operating System" substrate for reactive hardware manifolds
+- **Glass-Forge Manifest**: `Somatic_Metronome_GlassForge.flux.json` with TelemetryOverlay and ObservableLens
+- **Visual Manifold**: 60FPS flicker-free rendering with localized void-circle clearing
+- **Lazarus Sensor Mesh**: Autonomic background polling for I2C and hardware impedance
+- **Firmware Substrate**: Improved C++ boot sequence with high-end chimes and SOTA diagnostics
+
+## 0.8.6 - 2026-07-07
+
+- **Utah Studio**: unified Material light-theme GUI (`Start Utah Studio.bat`, port **8780**) — dashboard, build, flash, deploy, vibe, discovery, watchdog in one app
+- **Flash from GUI**: `flash_service.py` wraps PlatformIO CoreS3 upload (patterns from omniflash / vertexomniforge)
+- **In-process watchdog**: `watchdog_service.py` — no separate console window
+- **Install Utah Studio.bat** — one-click `host[studio]` deps (FastAPI, Ollama, watchdog, PlatformIO)
+
 ## 0.8.5 - 2026-07-07
 
 - **Utah Watchdog**: `utah_watchdog.py` + `Start Utah Watchdog.bat` — auto-deploy on `projects/` save

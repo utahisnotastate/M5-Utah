@@ -1,41 +1,30 @@
-# Utah Flux Studio / m5-utah
+# uTAH FLUX | Omega-Manifold
 
-[![CI](https://github.com/utahisnotastate/M5-Utah/actions/workflows/ci.yml/badge.svg)](https://github.com/utahisnotastate/M5-Utah/actions/workflows/ci.yml)
-[![m5utah CI](https://github.com/utahisnotastate/M5-Utah/actions/workflows/m5utah-ci.yml/badge.svg)](https://github.com/utahisnotastate/M5-Utah/actions/workflows/m5utah-ci.yml)
+**Build Sovereign hardware projects like Lego — no command line, no coding required.**
 
-**Build M5Stack projects like Lego — no command line, no coding required.**
+uTAH Flux Studio is the SOTA visual IDE for the Omega-7 timeline. Drag reactive bricks, connect them with field wires, and manifest your intent to the physical layer. Under the hood, **uTAH** is an intent-first framework: dual-core FreeRTOS microkernel, zero-copy binary wire formats, and the **Omega-Manifold** MicroPython engine.
 
-Utah Flux Studio is a visual IDE for children, makers, and enterprise teams. Drag colorful bricks, connect them with wires, press **Play**, and your device runs the project. Under the hood, **m5-utah** is a production-ready intent-first framework: dual-core FreeRTOS microkernel, zero-copy binary wire formats, formal typestate verification, and hardware-backed anti-replay fences.
+## Utah Studio — one app (v0.8.6)
 
-## Start the app (no CLI)
+**Double-click `Start Utah Studio.bat`** — a single Material light-theme GUI for everything:
 
-### Sovereign Watchdog (New!)
+| Panel | What it does |
+|-------|----------------|
+| **Dashboard** | Device status, quick actions, activity log |
+| **Build** | Visual Lego IDE (bricks, compile, play) |
+| **Flash firmware** | First-time CoreS3 upload via PlatformIO (no terminal) |
+| **Deploy** | Push projects from `projects/` |
+| **Vibe** | Ollama local intent coding |
+| **Discovery** | I2C sensor deck |
+| **Watchdog** | Auto-deploy on save |
 
-For the fastest development cycle, use the **Utah Watchdog**. It automatically detects your M5Stack and deploys your projects as soon as you save them.
+One-time setup: **`Install Utah Studio.bat`** → opens at `http://127.0.0.1:8780`
 
-1. Double-click `Start Utah Watchdog.bat`
-2. Drop any `.flux.json` or `.py` file into the `projects/` folder.
-3. Your M5Stack updates instantly.
+Legacy launchers (`Start Utah Flux Studio.bat`, UtahClaw, Forge, Watchdog) still work but Utah Studio replaces them for daily use.
 
-### Windows (Standard)
+> **Serial port:** Only one app may use COM at a time. Utah Studio manages connect/disconnect before flash.
 
-Double-click:
-
-`Start Utah Flux Studio.bat`
-
-### After one-time setup
-
-If Python is installed, run once:
-
-```text
-pip install -e host
-```
-
-Then always use the double-click launcher above.
-
-The studio opens in your browser at `http://127.0.0.1:8765`.
-
-## How it works
+## How it works (Build panel)
 
 1. **Drag bricks** from the left palette onto the board.
 2. **Connect dots** — output dot → input dot (like Lego studs).
@@ -79,7 +68,22 @@ The M5Stack ecosystem offers many entry points. **m5-utah** is the only stack th
 
 **Summary:** Arduino and ESP-IDF give you raw control but no unified intent pipeline, no typestate guards, and no kid-friendly IDE. UIFlow and EZData optimize for beginners or cloud dashboards but hide the wire protocol and lack formal verification, anti-replay fences, and dual-core orchestration. **m5-utah** targets both audiences: Lego-simple UX up front, bulletproof engineering underneath.
 
-## Production architecture (v0.8.5)
+## Production architecture (v0.9.0 - Glass-Forge)
+
+```
+[Human intent / Utah Flux / Glass-Forge Manifest]
+              │
+              ▼
+[utah_flux_core.py] ──► Reactive Manifold Engine (MicroPython)
+              │
+              ▼
+[Lazarus Sensor Mesh] ──► Autonomic I2C Polling & Hardware Health
+              │
+              ▼
+[Observable Lens] ──► 60FPS Fluid Geometry & Glassmorphism
+```
+
+## Production architecture (v0.8.6)
 
 ```
 [Human intent / Utah Flux / vibe IDE]

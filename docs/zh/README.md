@@ -30,7 +30,7 @@
 | 系统架构 | — | [architecture.md](architecture.md) |
 | Omega 防御栈（固件） | 刷写一次 | [omega-defense-stack.md](omega-defense-stack.md) |
 | 主权边缘层 | 刷写一次 | [sovereign-edge-tier.md](sovereign-edge-tier.md) |
-| Utah 看门狗 | `Start Utah Watchdog.bat` | [utah-watchdog.md](utah-watchdog.md) |
+| Utah Studio（统一 GUI） | `Start Utah Studio.bat` | [utah-studio.md](utah-studio.md) |
 | Utah Forge GUI | `Start Utah Forge.bat` | — |
 | 主权操作包 | `.sovereign/` | [sovereign-operator-pack.md](sovereign-operator-pack.md) |
 | 现实基底（Class-1） | 刷写一次 | [reality-substrate.md](reality-substrate.md) |
