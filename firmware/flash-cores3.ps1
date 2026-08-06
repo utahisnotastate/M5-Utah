@@ -10,11 +10,11 @@ function Stop-SerialPortHolders {
     param([string]$Port)
     $portNeedle = $Port.ToUpperInvariant()
     $procs = Get-CimInstance Win32_Process -ErrorAction SilentlyContinue | Where-Object {
+        if ($_.ProcessId -eq $PID) { return $false }
         $cmd = ($_.CommandLine | Out-String)
         if (-not $cmd) { return $false }
         $cmd -match 'platformio\s+device\s+monitor' -or
-        $cmd -match 'ghost_forge' -or
-        $cmd -match [regex]::Escape($portNeedle)
+        $cmd -match 'ghost_forge'
     }
     if (-not $procs) { return 0 }
     $killed = 0
