@@ -1,5 +1,7 @@
 # Omega 防御栈（一级边缘韧性）
 
+> **已移除。** 随本次修复 CoreS3 烧录脚本一同进行的固件清理中，`firmware/src/OmegaDefense.cpp` 及下列全部模块已从 `firmware/src/` 删除——它们从未被 `platformio.ini` 引用，也从未编译进实际固件，本页描述的是未实现的构想，并非已发布行为。当前固件只有一个文件：`firmware/src/main.cpp`。本页仅作历史存档。
+
 面向 M5Stack CoreS3 的固件加固模块，用于抵御时序侧信道、单节点故障与固件取证提取。通过 `firmware/src/OmegaDefense.cpp` 中的 `omegaDefenseInit()` 与 `omegaDefenseTick()` 集成。
 
 ## 模块

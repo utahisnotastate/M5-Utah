@@ -1,5 +1,7 @@
 # m5-utah 架构（中文摘要）
 
+> **固件部分内容已过期。** 下文提到的双核微内核（`M5Kernel` / `CrossCorePipe` / `SecureWireFence`）已随本次修复 CoreS3 烧录脚本的固件清理一并删除，属未引用的死代码。当前固件只有一个文件：`firmware/src/main.cpp`（Port B 7.83 Hz 脉冲程序）。主机端（Python / host/）部分不受影响。
+
 Utah Flux Studio / **m5-utah** 是面向 M5Stack 的**意图优先**控制平面：主机 Python 将对话与声明式意图编译为线路格式；ESP32 固件通过双核微内核执行。
 
 完整英文版：[architecture.md](../en/architecture.md)

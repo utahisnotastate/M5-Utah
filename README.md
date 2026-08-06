@@ -35,7 +35,7 @@ Under the hood:
 
 - **Utah-Flux** library (`host/utah_flux/`) — Lego bricks, project files, compiler
 - **m5resolver** engine (`host/m5resolver/`) — validation, typestate, secure wire, agentic recovery
-- **Firmware** (`firmware/`) — dual-core M5Kernel + Omega / Sovereign / Reality substrate stacks
+- **Firmware** (`firmware/`) — currently a single minimal sketch, `firmware/src/main.cpp` (CoreS3 Port-B pulse generator + touch/serial control + JSON telemetry). The dual-core M5Kernel / Omega / Sovereign / Reality-substrate modules previously described here were unused dead code and have been removed; see the deprecation notices atop [architecture.md](docs/en/architecture.md), [omega-defense-stack.md](docs/en/omega-defense-stack.md), [sovereign-edge-tier.md](docs/en/sovereign-edge-tier.md), and [reality-substrate.md](docs/en/reality-substrate.md).
 
 ## Why m5-utah vs the alternatives
 
@@ -68,25 +68,10 @@ The M5Stack ecosystem offers many entry points. **m5-utah** is the only stack th
 
 **Summary:** Arduino and ESP-IDF give you raw control but no unified intent pipeline, no typestate guards, and no kid-friendly IDE. UIFlow and EZData optimize for beginners or cloud dashboards but hide the wire protocol and lack formal verification, anti-replay fences, and dual-core orchestration. **m5-utah** targets both audiences: Lego-simple UX up front, bulletproof engineering underneath.
 
-## Production architecture (v0.9.0 - Glass-Forge)
+## Production architecture
 
 ```
-[Human intent / Utah Flux / Glass-Forge Manifest]
-              │
-              ▼
-[utah_flux_core.py] ──► Reactive Manifold Engine (MicroPython)
-              │
-              ▼
-[Lazarus Sensor Mesh] ──► Autonomic I2C Polling & Hardware Health
-              │
-              ▼
-[Observable Lens] ──► 60FPS Fluid Geometry & Glassmorphism
-```
-
-## Production architecture (v0.8.6)
-
-```
-[Human intent / Utah Flux / vibe IDE]
+[Human intent / Utah Flux / vibe IDE]   (host, Python — host/utah_flux/, host/m5resolver/)
               │
               ▼
 [typestate.py] ──► mathematical state legality
@@ -94,14 +79,13 @@ The M5Stack ecosystem offers many entry points. **m5-utah** is the only stack th
               ▼
 [secure_wire.py] ──► monotonic sequence tokens (#A)
               │
-              ▼  fluxwire binary transport
-[Core 0 CrossCorePipe] ──► SecureWireFence drops replays
-              │
-              ▼  lock-free ring
-[Core 1 M5Kernel] ──► registry, JIT, telemetry, autofence
+              ▼  USB serial
+[firmware/src/main.cpp] ──► CoreS3: Port-B pulse output, touch/serial control, JSON telemetry
 ```
 
-See [docs/en/architecture.md](docs/en/architecture.md) and ADRs `0041`–`0043` for typestate, OTA rollback, dashboard, and secure wire details.
+The host-side intent pipeline (typestate, secure wire, Utah Flux Studio) is real and unaffected by the firmware cleanup below. The dual-core `M5Kernel` / `CrossCorePipe` / `SecureWireFence` *firmware* runtime shown in older versions of this diagram was unused dead code and has been removed — see [docs/en/architecture.md](docs/en/architecture.md).
+
+> A "Glass-Forge" / `utah_flux_core.py` MicroPython UI layer exists as an experimental, **not-yet-committed** working prototype — it isn't part of the shipped v0.8.6 release and shouldn't be treated as production.
 
 ## Intent-Resolution Canvas (UtahClaw)
 
@@ -131,9 +115,9 @@ Browser: http://127.0.0.1:8024
 
 Docs: [docs/en/utah-claw-studio.md](docs/en/utah-claw-studio.md) · [Utah Watchdog](docs/en/utah-watchdog.md) · [中文](docs/zh/utah-claw-studio.md)
 
-## Omega defense stack (firmware)
+## Firmware (current state)
 
-Six edge-resiliency modules run on every CoreS3 boot: Brownian timing jitter, ESP-NOW mesh state mirror, PSRAM ephemeral vault, chrono scheduler, tensor scoring, and Lazarus RTC recovery. **Sovereign edge tier** (v0.8.3) adds phonon acoustic masking, IRAM matrix telematics, and swarm conslation frames. **Reality substrate** (v0.8.4) adds Akashic RF storage, chrono-kinetic actuation, mnemonic hive, biosymmetric bus, spatial UI, causal debugger, eigen compiler, and genesis boot. See [docs/en/omega-defense-stack.md](docs/en/omega-defense-stack.md), [docs/en/sovereign-edge-tier.md](docs/en/sovereign-edge-tier.md), and [docs/en/reality-substrate.md](docs/en/reality-substrate.md).
+`firmware/src/main.cpp` is the entire firmware: a non-blocking 7.83 Hz 50%-duty square wave on Port B (G8), START/STOP over USB serial, touch-to-toggle, on-screen status, and 1 Hz JSON telemetry. The "Omega defense stack" / "Sovereign edge tier" / "Reality substrate" modules described in earlier releases (v0.8.2–v0.8.4) were unused dead code — never referenced by `platformio.ini` or linked into a build — and have been deleted. Their doc pages are kept for historical reference only, each marked with a removal notice: [docs/en/omega-defense-stack.md](docs/en/omega-defense-stack.md), [docs/en/sovereign-edge-tier.md](docs/en/sovereign-edge-tier.md), [docs/en/reality-substrate.md](docs/en/reality-substrate.md).
 
 ## One-time firmware flash (adult helper)
 

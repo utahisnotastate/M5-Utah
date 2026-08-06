@@ -29,13 +29,14 @@ Use public **Utah Forge** (`Start Utah Forge.bat`) or **Utah Watchdog** when you
 | Field graph + live IMU wires | Local Ghost Forge + `examples/sanctum.flux.json` |
 | Offline vibe canvas | [UtahClaw](utah-claw-studio.md) |
 
-## Firmware tiers (after one flash)
+## Firmware (after one flash)
 
-All workflows share the same CoreS3 firmware:
-
-1. [Omega defense stack](omega-defense-stack.md) — jitter, mesh, PSRAM vault
-2. [Sovereign edge tier](sovereign-edge-tier.md) — phonon mask, matrix, swarm
-3. [Reality substrate](reality-substrate.md) — Akashic RF, chrono-kinetic, genesis
+All workflows share the same CoreS3 firmware: `firmware/src/main.cpp`, a single-file
+Port-B pulse sketch with serial/touch control and JSON telemetry. The "Omega defense
+stack" / "Sovereign edge tier" / "Reality substrate" tiers previously linked here were
+unused dead code and have been removed — see the removal notices on
+[omega-defense-stack.md](omega-defense-stack.md), [sovereign-edge-tier.md](sovereign-edge-tier.md),
+and [reality-substrate.md](reality-substrate.md) for history.
 
 ## Start reading
 

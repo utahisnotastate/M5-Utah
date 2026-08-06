@@ -1,5 +1,14 @@
 # Omega Defense Stack (Tier-1 Edge Resiliency)
 
+> **Removed.** As of the firmware cleanup that shipped alongside the CoreS3
+> flash-script fix, `firmware/src/OmegaDefense.cpp` and every module below
+> were deleted from `firmware/src/`. They were unused by `platformio.ini`
+> and never actually linked into a running build — this page described
+> aspirational/fictional functionality, not shipped behavior. Current
+> firmware is a single file, `firmware/src/main.cpp`, documented in the
+> [operations runbook](operations-runbook.md). This page is kept for
+> historical reference only.
+
 Firmware modules that harden M5Stack CoreS3 devices against timing side-channels, single-node failure, and forensic firmware extraction. Integrated via `omegaDefenseInit()` and `omegaDefenseTick()` in `firmware/src/OmegaDefense.cpp`.
 
 ## Modules

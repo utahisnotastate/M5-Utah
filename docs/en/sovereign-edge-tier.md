@@ -1,5 +1,12 @@
 # Sovereign Edge Tier (Declarative Runtime)
 
+> **Removed.** As of the firmware cleanup that shipped alongside the CoreS3
+> flash-script fix, `AcousticMask.*`, `MatrixCompute.*`, `SwarmSoul.*`, and
+> the rest of `firmware/src/` were deleted — they were unused by
+> `platformio.ini`, never linked into a running build, and the current
+> firmware (`firmware/src/main.cpp`) is a single, honest CoreS3 pulse
+> sketch. This page is kept for historical reference only.
+
 Firmware modules that shift CoreS3 from static clock-cycle execution into an adaptive sovereign runtime: phonon-routing acoustic masking, IRAM matrix telematics, and asynchronous swarm conslation over the shared ESP-NOW bus.
 
 Integrated via `sovereignEdgeInit()` and `sovereignEdgeTick()` (called from `omegaDefenseTick` on Core 1).

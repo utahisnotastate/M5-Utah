@@ -1,5 +1,7 @@
 # 主权边缘层（声明式运行时）
 
+> **已移除。** 随本次修复 CoreS3 烧录脚本一同进行的固件清理中，`AcousticMask.*`、`MatrixCompute.*`、`SwarmSoul.*` 等 `firmware/src/` 模块已被删除——均为未引用的死代码。当前固件只有一个文件：`firmware/src/main.cpp`。本页仅作历史存档。
+
 将 CoreS3 从静态时钟周期陷阱转为自适应主权运行时的固件模块：声子路由声学掩蔽、IRAM 矩阵遥测、以及共享 ESP-NOW 总线上的异步群魂同步。
 
 通过 `sovereignEdgeInit()` 与 `sovereignEdgeTick()` 集成（在 Core 1 的 `omegaDefenseTick` 中调用）。

@@ -1,5 +1,14 @@
 # m5-utah Architecture
 
+> **Firmware section is stale.** The dual-core `M5Kernel` / `CrossCorePipe` /
+> `SecureWireFence` runtime described below was deleted from
+> `firmware/src/` in the same cleanup that fixed the CoreS3 flash script —
+> it was unused dead code, never wired into `platformio.ini`. Current
+> firmware is a single file, `firmware/src/main.cpp` (a 7.83 Hz Port-B
+> pulse sketch). The host-side sections (Python orchestration, host/) are
+> unaffected. This page's firmware content is kept for historical
+> reference only.
+
 Utah Flux Studio / **m5-utah** implements an intent-first control plane for M5Stack devices. Host-side Python orchestration compiles conversational and declarative intents into wire formats; firmware on the ESP32 executes them through a thin boundary (see [ADR 0001](../adr/0001-intent-first-architecture.md) and [ADR 0002](../adr/0002-thin-firmware-boundary.md)).
 
 ## System overview

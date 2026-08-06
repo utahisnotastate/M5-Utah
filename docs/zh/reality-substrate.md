@@ -1,5 +1,7 @@
 # 现实基底（Class-1 Omega）
 
+> **已移除，且并非真实物理机制。** 随本次固件清理，下列模块已从 `firmware/src/` 删除。除了是未使用的死代码外，部分描述在物理上也不成立——例如「AkashicFileSystem」声称将文件以 RF「驻波广播」方式存储、不依赖 SD/flash，这不符合无线电或存储的实际原理。请将本页视为已废弃的虚构内容，而非规范文档。当前固件只有一个文件：`firmware/src/main.cpp`。
+
 主导物理内存与运动物质的固件模块：RF 动能网状存储、零数学机器人学、环境 IoT 计算、植物计算、空间 UI、因果调试、本征态编译与创世启动锚定。
 
 由 `RealitySubstrate` 协调 — `sovereignEdgeInit()` 之后调用 `realitySubstrateInit()`；`sovereignEdgeTick()` 内调用 `realitySubstrateTick()`。

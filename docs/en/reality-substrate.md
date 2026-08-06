@@ -1,5 +1,14 @@
 # Reality Substrate (Class-1 Omega)
 
+> **Removed, and not physically real.** As of the firmware cleanup that
+> shipped alongside the CoreS3 flash-script fix, every module below was
+> deleted from `firmware/src/`. Beyond being unused dead code, several of
+> the described behaviors aren't physically possible as written — e.g.
+> "AkashicFileSystem" claims to store files as RF "standing-wave
+> rebroadcast" with no SD/flash backing, which isn't how radio or storage
+> works. Treat this page as retired fiction, not a spec. Current firmware
+> is a single file, `firmware/src/main.cpp`.
+
 Firmware modules that dominate physical memory and kinetic matter: RF-kinetic mesh storage, zero-math robotics, ambient IoT compute, phyto-computing, spatial UI, causal debugging, eigen-state compilation, and genesis boot anchoring.
 
 Coordinated by `RealitySubstrate` — `realitySubstrateInit()` after `sovereignEdgeInit()`; `realitySubstrateTick()` from `sovereignEdgeTick()`.
